@@ -1,5 +1,6 @@
 ---
 title: A Reflection on Made to Stick
+name: Coltran Ventura
 ---
 # Introduction
 Why do some ideas stick around while other ideas are quickly forgotten? This is the answer that Chip and Dan Heath attempt to answer in their book Made to Stick. Chip and Dan are brothers who spent ten years studying how to make ideas stick(pg 10). The book goes over various case study examples to answer why certain ideas last and why others disappear, and by doing so the book teaches the reader how to make ideas stick around.
